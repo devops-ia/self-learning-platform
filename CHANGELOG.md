@@ -1,3 +1,11 @@
+## [1.3.24](https://github.com/devops-ia/self-learning-platform/compare/v1.3.23...v1.3.24) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#109](https://github.com/devops-ia/self-learning-platform/issues/109)) ([f33616c](https://github.com/devops-ia/self-learning-platform/commit/f33616c13d156fc1649f569ae172bbed259acfe2))
+* **deps:** bump the npm group with 18 updates ([#108](https://github.com/devops-ia/self-learning-platform/issues/108)) ([0b36a2b](https://github.com/devops-ia/self-learning-platform/commit/0b36a2b5b90acea02306b6a1a27304a1cfe267b8))
+
 ## [1.3.23](https://github.com/devops-ia/self-learning-platform/compare/v1.3.22...v1.3.23) (2026-11-18)
 
 
