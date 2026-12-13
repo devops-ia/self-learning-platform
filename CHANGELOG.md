@@ -1,3 +1,10 @@
+## [1.3.25](https://github.com/devops-ia/self-learning-platform/compare/v1.3.24...v1.3.25) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** bump dompurify from 3.4.17 to 3.5.1 ([#111](https://github.com/devops-ia/self-learning-platform/issues/111)) ([ce35481](https://github.com/devops-ia/self-learning-platform/commit/ce3548182b061bdbdb7cd16281ef681ef8bd8ca3))
+
 ## [1.3.24](https://github.com/devops-ia/self-learning-platform/compare/v1.3.23...v1.3.24) (2026-12-04)
 
 
