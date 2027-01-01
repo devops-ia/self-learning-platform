@@ -1,3 +1,9 @@
+## [1.3.26](https://github.com/devops-ia/self-learning-platform/compare/v1.3.25...v1.3.26) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** bump the npm group with 20 updates ([#113](https://github.com/devops-ia/self-learning-platform/issues/113)) ([b5479c9](https://github.com/devops-ia/self-learning-platform/commit/b5479c97dbe1e304cd59610ffb0a326279425b14))
+
 ## [1.3.25](https://github.com/devops-ia/self-learning-platform/compare/v1.3.24...v1.3.25) (2026-12-13)
 
 
